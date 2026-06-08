@@ -9,7 +9,7 @@
 # ========================================================
 
 # Define Hosting
-hosting="https://raw.githubusercontent.com/maruqdeen/NETSURF/main/file"
+hosting="https://raw.githubusercontent.com/meekthrill/NETSURF/main/file"
 
 if [ -f "/usr/local/etc/v2ray/domain" ]; then
 echo "Script Already Installed"
